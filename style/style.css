@@ -13,6 +13,118 @@ body{
   font-family: "Inter", sans-serif;
 }
 /* Shared class  */
+.max-width{
+  max-width: 1440px;
+  margin: 0 auto;
+}
+.primary-btn{
+  padding: 16px 21px;
+  color: #ffffff;
+  background-color: #ff5959;
+  border-radius: 5px;
+  border: none;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+.all-heading{
+  font-size: 3rem;
+  font-weight: 700;
+  color: #121212;
+}
+.all-paragraph{
+  font-size: 1.2rem;
+  color: #707070;
+  line-height: 28px;
+}
+.margin-auto{
+  margin: 0 auto;
+}
 
 
 /* Main Class  */
+
+/* header ection  */
+header{
+  background-image: url(../images/donation13.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 100%;
+}
+.banner-container{
+  max-width: 826px;
+  text-align: center;
+  color: #ffffff;
+  padding: 150px 0;
+}
+.banner-container h1{
+    font-size: 4rem;
+    font-weight: 700;
+    max-width: 826px;
+}
+.banner-container p{
+    font-size: 1.2rem;
+    padding: 25px 0;
+     max-width: 690px;
+}
+/* Today section  */
+.today{
+  padding-top: 130px;
+  max-width: 765px;
+  text-align: center;
+}
+.today p{
+  padding-top: 20px;
+  width: 100%;
+  max-width: 695px;
+}
+.today-card{
+  padding-top: 50px;
+  padding-bottom: 40px;
+  width: 100%;
+  max-width: 765px;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+}
+.tk-card{
+  font-size: 1.8rem;
+  font-weight: 700;
+  background-color: #fafafa;
+  color: #707070;
+  padding: 44px 22px;
+  box-shadow: 4px 4px 4px 0px rgba(0, 0, 0, 0.2);
+}
+
+.hide{
+  display: none !important;
+}
+
+/* responsive design  */
+@media  screen and (max-width: 576px) {
+  .all-heading{
+  font-size: 2rem;
+  }
+  .all-paragraph{
+    padding: 5px;
+  }
+  header{
+    width: 100%;
+  }
+  .banner-container{
+  padding: 80px 0;
+}
+  .banner-container h1{
+    font-size: 2.5rem;
+  }
+
+  /* today  */
+  .today{
+  padding-top: 60px;
+}
+.today-card{
+  grid-template-columns: repeat(1, 1fr);
+}
+.tk-card{
+  padding: 30px 0px;
+}
+}
