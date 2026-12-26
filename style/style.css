@@ -153,6 +153,23 @@ header{
   max-width: 455px;
   height: 477px;
 }
+/* survive */
+.survive{
+  max-width: 1200px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  align-items: center;
+}
+.survive-text{
+  max-width: 480px;
+  display: grid;
+  gap: 20px;
+}
+.survive img{
+  width: 100%;
+  max-width: 455px;
+  height: 477px;
+}
 
 .hide{
   display: none !important;
@@ -177,7 +194,7 @@ header{
   }
 
   /* today  */
-  .today, .plan, .depend{
+  .today, .plan, .depend, .survive{
   padding-top: 60px;
 }
 .today-card{
@@ -193,6 +210,14 @@ header{
 /* depend */
 .depend{
   grid-template-columns: repeat(1, 1fr);
+  text-align: center;
+  gap: 40px;
+}
+/* survive */
+.survive{
+  /* grid-template-columns: repeat(1, 1fr); */
+  display: flex;
+  flex-direction: column-reverse;
   text-align: center;
   gap: 40px;
 }
