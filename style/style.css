@@ -135,6 +135,25 @@ header{
   color: #707070;
 }
 
+/* depend */
+.depend{
+  max-width: 1200px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  align-items: center;
+  gap: 80px;
+}
+.depend-text{
+  max-width: 495px;
+  display: grid;
+  gap: 20px;
+}
+.depend img{
+  width: 100%;
+  max-width: 455px;
+  height: 477px;
+}
+
 .hide{
   display: none !important;
 }
@@ -158,7 +177,7 @@ header{
   }
 
   /* today  */
-  .today, .plan{
+  .today, .plan, .depend{
   padding-top: 60px;
 }
 .today-card{
@@ -170,5 +189,11 @@ header{
 /* plan  */
 .card-plan{
   grid-template-columns: repeat(1, 1fr);
+}
+/* depend */
+.depend{
+  grid-template-columns: repeat(1, 1fr);
+  text-align: center;
+  gap: 40px;
 }
 }
